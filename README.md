@@ -7,7 +7,7 @@ Sistema desktop desenvolvido em Java com JavaFX para controle de estoque e pedid
 - **Apache Maven 3.8+**
 - **VS Code** com o pacote *Extension Pack for Java* instalado
 
-## Como Executar no VS Code
+## Como Executar no VS Code (linux)
 1. Abra a pasta raiz do projeto (`sistema-armazem`) no VS Code.
 2. Aguarde o Maven baixar as dependências do JavaFX automaticamente.
 3. Abra o terminal integrado (`Ctrl + '`) e execute:
